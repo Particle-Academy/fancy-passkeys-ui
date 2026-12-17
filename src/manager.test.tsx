@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor } from "./test-dom";
 import { PasskeyManager, type PasskeyManagerProps, type PasskeyManagerState } from "./PasskeyManager";
 import type { PasskeyActivityEvent, PasskeySummary } from "./types";
 

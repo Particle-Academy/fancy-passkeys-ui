@@ -75,8 +75,6 @@
   "devDependencies": {
     "@particle-academy/react-fancy": "^4.17.1",
     "@simplewebauthn/browser": "^14.0.0",
-    "@testing-library/dom": "^10.4.0",
-    "@testing-library/react": "^16.3.0",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.4",
     "eslint": "^10.8.0",
