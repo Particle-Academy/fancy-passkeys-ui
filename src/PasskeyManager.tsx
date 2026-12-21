@@ -219,7 +219,7 @@ export function PasskeyManager({
           handle, so a surface never nests two alerts. */}
       {value.error ? (
         <div data-fancy-passkey-error={value.error.code} className="fancy-passkey__error">
-          <Callout color="red">{value.error.message}</Callout>
+          <Callout color="danger">{value.error.message}</Callout>
         </div>
       ) : null}
 
@@ -288,7 +288,7 @@ export function PasskeyManager({
                     data-fancy-passkey-cloned={passkey.id}
                     className="fancy-passkey-manager__cloned"
                   >
-                    <Callout color="red">
+                    <Callout color="danger">
                       Possible clone detected on{" "}
                       <time dateTime={passkey.clonedAt}>{isoDate(passkey.clonedAt)}</time>. This
                       credential&apos;s signature counter went backwards, which means the private
@@ -303,7 +303,7 @@ export function PasskeyManager({
                       <Button
                         type="button"
                         size="sm"
-                        color="blue"
+                        color="info"
                         disabled={busy}
                         data-fancy-passkey-action="save-rename"
                         data-fancy-passkey-id={passkey.id}
@@ -361,7 +361,7 @@ export function PasskeyManager({
                     data-fancy-passkey-last={String(pending.isLastPasskey)}
                     className="fancy-passkey-manager__confirm"
                   >
-                    <Callout color={pending.isLastPasskey ? "red" : "amber"}>
+                    <Callout color={pending.isLastPasskey ? "danger" : "warning"}>
                       {pending.isLastPasskey
                         ? `This is your last passkey. Revoking “${passkey.name ?? "Unnamed passkey"}” removes the only passkey on this account — if it is also your only way in, you will be locked out.`
                         : `Revoke “${passkey.name ?? "Unnamed passkey"}”? That authenticator will no longer be able to sign in.`}
@@ -370,7 +370,7 @@ export function PasskeyManager({
                       <Button
                         type="button"
                         size="sm"
-                        color="red"
+                        color="danger"
                         disabled={busy}
                         data-fancy-passkey-action="confirm-revoke"
                         data-fancy-passkey-id={pending.id}
@@ -402,7 +402,7 @@ export function PasskeyManager({
         <div className="fancy-passkey-manager__footer">
           <Button
             type="button"
-            color="blue"
+            color="info"
             icon="plus"
             loading={busy}
             disabled={busy}

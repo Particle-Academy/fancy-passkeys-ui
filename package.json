@@ -1,6 +1,6 @@
 {
   "name": "@particle-academy/fancy-passkeys-ui",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "description": "React surfaces for passkey (WebAuthn) sign-in and passkey management, plus a React-free browser-ceremony subpath. Controlled, JSON-serializable, agent-bridgeable — and deliberately not agent-completable.",
   "keywords": [
     "passkey",
@@ -66,14 +66,14 @@
     "prepublishOnly": "tsup"
   },
   "peerDependencies": {
-    "@particle-academy/react-fancy": ">=4.9.0",
+    "@particle-academy/react-fancy": ">=6.33.0 <7.0.0",
     "@simplewebauthn/browser": ">=13.3.0 <15",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "tailwindcss": "^4.0.0"
   },
   "devDependencies": {
-    "@particle-academy/react-fancy": "^4.17.1",
+    "@particle-academy/react-fancy": "^6.33.0",
     "@simplewebauthn/browser": "^14.0.0",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.4",

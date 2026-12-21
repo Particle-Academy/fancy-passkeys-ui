@@ -37,14 +37,14 @@ export function PasskeyStatus({
       data-fancy-passkey-supported={String(supported)}
       className={cn("fancy-passkey fancy-passkey-status", className)}
     >
-      <Badge variant="soft" color={supported ? "emerald" : "zinc"} data-fancy-passkey-flag="supported">
+      <Badge variant="soft" color={supported ? "success" : "zinc"} data-fancy-passkey-flag="supported">
         {supported ? "Passkeys supported" : "Passkeys unavailable"}
       </Badge>
 
       {supported && platformAuthenticator !== null ? (
         <Badge
           variant="soft"
-          color={platformAuthenticator ? "emerald" : "zinc"}
+          color={platformAuthenticator ? "success" : "zinc"}
           data-fancy-passkey-flag="platform-authenticator"
         >
           {platformAuthenticator ? "Built-in authenticator" : "No built-in authenticator"}
@@ -54,7 +54,7 @@ export function PasskeyStatus({
       {supported && conditionalUi !== null ? (
         <Badge
           variant="soft"
-          color={conditionalUi ? "emerald" : "zinc"}
+          color={conditionalUi ? "success" : "zinc"}
           data-fancy-passkey-flag="conditional-ui"
         >
           {conditionalUi ? "Autofill sign-in" : "No autofill sign-in"}

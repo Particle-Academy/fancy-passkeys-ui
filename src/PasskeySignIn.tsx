@@ -164,7 +164,7 @@ export function PasskeySignIn({
   const button = (
     <Button
       type="button"
-      color="blue"
+      color="info"
       icon="fingerprint"
       loading={busy}
       disabled={unsupported || busy || value.status === "success"}
@@ -217,7 +217,7 @@ export function PasskeySignIn({
           screen reader and to `getByRole`. */}
       {value.status === "error" && value.error ? (
         <div data-fancy-passkey-error={value.error.code} className="fancy-passkey__error">
-          <Callout color="red">{value.error.message}</Callout>
+          <Callout color="danger">{value.error.message}</Callout>
         </div>
       ) : null}
 

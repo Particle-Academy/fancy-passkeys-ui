@@ -11,8 +11,12 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-21
+
 ### Changed
 
+- **BREAKING: needs `@particle-academy/react-fancy` 6.33.0 or newer** (peer range `>=6.33.0 <7.0.0`, was `>=4.9.0`), the release that added the intent colours used below. **To do:** `npm install @particle-academy/react-fancy@^6.33.0` before or with this upgrade. No prop changed.
+- **Every colour follows the theme.** The surfaces passed fixed hues to react-fancy (`red`, `amber`, `blue`, `emerald`), which a theme cannot restyle. They now pass intents: errors and revoke are `danger`, the revoke confirmation is `warning` (`danger` for the last passkey), sign-in, enroll and save are `info`, and supported features are `success`. **No default colour looks different:** each intent paints the hue it replaces until a theme sets `--fancy-p-*`.
 - Use Vitest, jsdom and a local React createRoot/act test harness; remove testing-library development dependencies without changing assertions or test counts.
 
 ### Security
